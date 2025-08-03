@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "DSA Hint Bot",
+  "version": "1.0",
+  "description": "One-click hints for DSA problems (no cheating!)",
+  "background": {
+    "service_worker": "dist/background.js"
+  },
+  "content_scripts": [{
+    "matches": ["*://leetcode.com/*", "*://codeforces.com/*"],
+    "js": ["content.js"]
+  }],
+  "permissions": ["scripting"],
+  "host_permissions": ["<all_urls>"],
+  "icons": {
+    "48": "icon.png"
+  }
+}
