@@ -7,7 +7,7 @@
     "service_worker": "dist/background.js"
   },
   "content_scripts": [{
-    "matches": ["*://leetcode.com/*", "*://codeforces.com/*"],
+    "matches": ["*://leetcode.com/problems/*", "*://codeforces.com/*"],
     "js": ["content.js"]
   }],
   "permissions": ["scripting"],
