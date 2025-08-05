@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "DSA Hint Bot",
-  "version": "1.0",
+  "version": "2.0",
   "description": "One-click hints for DSA problems (no cheating!)",
   "background": {
     "service_worker": "dist/background.js"

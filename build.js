@@ -51,7 +51,7 @@ try {
   console.log('🔨 Building extension...');
   execSync(buildCmd, { stdio: 'inherit' });
   console.log('✅ Build completed successfully!');
-  
+
   if (apiKey) {
     console.log('🔑 API key configured and ready to use');
   } else {
